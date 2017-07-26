@@ -1,0 +1,43 @@
+             
+
+**“Generador De Código QR”**
+
+Curso: Ingeniería De Software II.
+Docente: Ing. Ivan Soria Solis 
+ Integrantes:
+ 
+o	Salcedo Porras Abrahan.
+o	Mondalgo Huamán Eleuterio
+
+
+MANUAL DE USUARIO
+
+PORTADA
+ Al acceder ala web podremos ver un menu con tres opciones que esta con la caracteristica de los tres clik, el cual cada uno de las opciones muestra la direccion de URL,ECC(Claridad del imagen QR) y el tamaño del imagen QR.
+Y en la parte abajo nos muestra el imagen de QR de cada URL,tanto de diferentes paginas que el usuario puede ingresar para poder generar el codigo QR .
+
+OPCIÓN URL
+ Esta opción nos permite ingresar los URLs de diferentes páginas, para que nos pueda generar el imagen QR.
+
+OPCIÓN ECC 
+ La opción ECC nos permite elegir la forma o la claridad de la imagen.
+ 
+OPCIÓN TAMAÑO 
+ La opción tamaño nos permite elegir el tamaño del imagen QR, en la opción aparece del 1 al 10.
+		  
+
+OPCIÓN GENERAR 
+Nos permite mostrar la imagen QR del URL ingresado 
+
+REVISTA VIRTUAL Y LOS CÓDIGOS QR
+ Los códigos Qr contienen los link en cada imagen que aparece en la revista ya sea una revista virtual o física  son muy llamativos ya que podrá direccionarlo mediante un Smartphone a dicha web así dándole una innovación y atracción tecnológica.
+Es una tendencia que incluso posteriormente se puede agregar realidad aumentada para de esa forma ser mas atractivo y los usuarios puedan disfrutar de una experiencia única.
+ 
+REVISTA  VIRTUAL 
+ Es una revista con páginas que lo podrás ver atreves de una computadora en el cual en cada imagen nos muestra un código Qr el cual nos permitirá acceder a cada evento turístico, restaurante, trasporte cada uno mostrándonos mucha información para así se le haga más fácil al visitante . 
+ 
+CONCLUSIÓN
+ Es todo un sistema versión 0.1 que aún falta muchas cosas pero para su inicio cumple todo lo básico y cumpliendo con la información necesaria mostrada al mundo y a su vez verlo como una forma innovadora de utilizar las herramientas de la revista virtual y los códigos Qr.
+
+
+
